@@ -1,8 +1,8 @@
-## Welcome to the linux_learning wiki!
+# Welcome to the linux_learning wiki!
 
-### Text editing 
+## Text editing 
 
-#### VI / VIM 
+### VI / VIM 
 
 #### Hotkeys and shortcuts
 
@@ -15,7 +15,7 @@ left = h
 right = l
 
 ```
-Insert modes
+ - Insert modes
 
 ```
 i = move into insert mode at cursor location
@@ -23,7 +23,7 @@ o = Insert line below and enter insert mode
 O = Insert line above and enter insert mode
 ```
 
-#### Undo / Redo changes
+ - Undo / Redo changes
 
 ```
 u = undo last change
@@ -32,10 +32,10 @@ Ctrl + r = redo last change
 ```
 
 
-#### Cut / delete / copy / paste
+ - Cut / delete / copy / paste
 
 
-delete
+	- delete
 
 ```
 dd = delete current line
@@ -43,7 +43,7 @@ dd = delete current line
 ``````
 
 
-copy (yank)
+	- copy (yank)
 
 ```
 yy = copy current line
@@ -52,7 +52,7 @@ yy = copy current line
 
 
 ```
-cut 
+	- cut 
 
 ```
 cc = cut current line and enter insert mode
