@@ -28,7 +28,6 @@ O = Insert line above and enter insert mode
 ```
 u = undo last change
 Ctrl + r = redo last change
-
 ```
 
  - delete
@@ -37,17 +36,12 @@ Ctrl + r = redo last change
 dd = delete current line
 3dd = Delete the following three lines (specify number of lines before dd e.g 54dd deletes the next 54 lines
 
-```
-
-
  - copy (yank)
 
 ```
 yy = copy current line
 
 3yy = copy the three lines below the cursor (specify number of lines to yank)
-
-
 ```
  - cut 
 
@@ -55,6 +49,5 @@ yy = copy current line
 ```
 cc = cut current line and enter insert mode
 3cc = cut following three lines and enter insert mode
-
 ```
 
