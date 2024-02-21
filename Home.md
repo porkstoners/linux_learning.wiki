@@ -31,19 +31,16 @@ Ctrl + r = redo last change
 
 ```
 
-
- - Cut / delete / copy / paste
-
-
-	- delete
+ - delete
 
 ```
 dd = delete current line
 3dd = Delete the following three lines (specify number of lines before dd e.g 54dd deletes the next 54 lines
+
 ```
 
 
-	- copy (yank)
+ - copy (yank)
 
 ```
 yy = copy current line
@@ -52,10 +49,12 @@ yy = copy current line
 
 
 ```
-	- cut 
+ - cut 
+
 
 ```
 cc = cut current line and enter insert mode
 3cc = cut following three lines and enter insert mode
+
 ```
 
