@@ -13,7 +13,8 @@ up = k
 down = j 
 left = h
 right = l
-
+ctrl + end = move to end of file
+ctrl + home = move to the start of file
 ```
  - Insert modes
 
@@ -40,7 +41,6 @@ dd = delete current line
 
 ```
 yy = copy current line
-
 3yy = copy the three lines below the cursor (specify number of lines to yank)
 ```
  - cut 
@@ -51,3 +51,10 @@ cc = cut current line and enter insert mode
 3cc = cut following three lines and enter insert mode
 ```
 
+ - paste
+
+```
+p = paste clipboard below cursor
+```
+
+#### Replace 
