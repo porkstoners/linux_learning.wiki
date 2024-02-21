@@ -40,7 +40,7 @@ Ctrl + r = redo last change
 ```
 dd = delete current line
 3dd = Delete the following three lines (specify number of lines before dd e.g 54dd deletes the next 54 lines
-``````
+```
 
 
 	- copy (yank)
