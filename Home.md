@@ -1,6 +1,7 @@
 # Welcome to the linux_learning wiki!
 
-## Text editing 
+## VIM 
+## CREATE Bootable Media
 
 ### VI / VIM 
 
@@ -58,3 +59,9 @@ p = paste clipboard below cursor
 ```
 
 #### Replace 
+
+
+
+### Create boot flash with DD 
+
+
