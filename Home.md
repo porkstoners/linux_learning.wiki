@@ -63,5 +63,14 @@ p = paste clipboard below cursor
 
 
 ### Create boot flash with DD 
+Download the required .iso to your local file system or an accessible mount
 
+Insert your USB device and find is using the DF command  
+```
+df | grep -i usb
+```
+Run the dd command making sure to edit the path to your .iso file. This can take a while depending on the speed of your flash drive and the size of the iso. 
+```
+sudo dd if=/path/to/distro.iso of=/dev/sdb bs=1M
+```
 
