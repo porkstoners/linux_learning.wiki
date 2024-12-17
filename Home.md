@@ -58,7 +58,7 @@ cc = cut current line and enter insert mode
 p = paste clipboard below cursor
 ```
 
-#### Replace 
+
 
 
 
