@@ -2,7 +2,6 @@
 
 ## VIM 
 ## CREATE Bootable Media
-
 ### VI / VIM 
 
 #### Hotkeys and shortcuts
@@ -37,6 +36,8 @@ Ctrl + r = redo last change
 ```
 dd = delete current line
 3dd = Delete the following three lines (specify number of lines before dd e.g 54dd deletes the next 54 lines
+Ctrl+W = Delete the word before the cursor
+Ctrl+U = Delete the all chracters before the cursor
 ```
  - copy (yank)
 
